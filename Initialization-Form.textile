@@ -1,0 +1,18 @@
+Project goal:
+The project's main goal is to manifest the best and available location of electric charging stations, Thus, allowing EV users without home charging stations or users on the go to choose the best recharging location.
+
+Who is the system for:
+Electric vehicle users.
+
+Permissions:
+Admin - They can edit station locations, add new ones and remove old ones. 
+User – EV owners using the app.
+
+Short description of the system: 
+The system will hold a database of all electric vehicle charging stations & their reviews, together with a database of users registered to the system. 
+Every user can search for charging stations around his/any other location and navigate to that station, the user can also see the reviews left by other users who have visited the stations. 
+
+Possible issues:
+● App success depends on user engagement - risk of low engagement
+● Lack of a good API for electric stations.
+● Manual filtering & approval of reviews is tedious and long
